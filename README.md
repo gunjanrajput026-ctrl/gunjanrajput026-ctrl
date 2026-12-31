@@ -1,12 +1,17 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=220&section=header&text=Gunjan%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=DevSecOps%20%7C%20Cloud%20Infrastructure%20%7C%20Azure%20Landing%20Zones&descSize=18&descAlignY=60" width="100%" alt="Gunjan Kumar banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1e3a8a,100:06b6d4&height=230&section=header&animation=fadeIn" width="100%" alt="Azure DevSecOps Banner"/>
 
-# Gunjan Kumar — Cloud & DevSecOps Engineer
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=75&lines=GUNJAN+KUMAR;CLOUD+%26+DEVSECOPS+ENGINEER;AZURE+%7C+TERRAFORM+%7C+CI%2FCD;ENGINEERING+SECURE+CLOUD+PLATFORMS" alt="Typing SVG"/>
+</a>
+
+# Cloud & DevSecOps Engineer
 
 **Engineering Secure, Governed and Scalable Azure Platforms**
 
-*Landing Zones • Infrastructure as Code • CI/CD Automation • Cloud Migration • FinOps • Vendor Governance*
+*Azure Landing Zones • Infrastructure as Code • DevSecOps • CI/CD Automation • Cloud Migration • FinOps*
 
 <br/>
 
@@ -21,9 +26,22 @@
 
 ## 👨‍💻 About Me
 
-I am a **DevSecOps Engineer** who designs and automates enterprise-grade cloud platforms on **Microsoft Azure**. My work focuses on **secure, governed and cost-optimised** environments built with **Terraform** and **Azure DevOps**, and on leading **large-scale migrations** from on-premises datacenters to the cloud.
+I am a **Cloud & DevSecOps Engineer** focused on designing, automating and managing secure, scalable and production-ready cloud infrastructure on **Microsoft Azure**.
 
-My background started in **telecom infrastructure (2019)** and evolved into **cloud and DevSecOps**, which gives me an operations-first mindset: *if it is not automated, monitored and recoverable, it is not production-ready.*
+My professional journey started in **2015**, and since **2019, I have continuously progressed towards DevOps and Cloud Engineering**, strengthening my expertise in infrastructure automation, CI/CD pipelines, cloud networking, security and Infrastructure as Code.
+
+My technical focus includes:
+
+- **Cloud Infrastructure:** Microsoft Azure, Landing Zones, Hub & Spoke Architecture.
+- **Infrastructure as Code:** Terraform, reusable modules and remote state management.
+- **DevSecOps:** Checkov, Gitleaks, security scanning and policy enforcement.
+- **CI/CD Automation:** Azure DevOps, YAML pipelines, Git and deployment strategies.
+- **Cloud Security:** Microsoft Entra ID, RBAC, Key Vault, NSG and Azure Firewall.
+- **Operations:** Monitoring, troubleshooting, backup, disaster recovery and cost optimisation.
+
+I believe in building infrastructure that is **automated, secure by design, governed through policy and continuously monitored**.
+
+*My engineering philosophy: Automate everything. Secure every layer. Monitor continuously. Build for reliability.*
 
 ---
 
@@ -49,7 +67,7 @@ My background started in **telecom infrastructure (2019)** and evolved into **cl
 ## 📌 Featured Repositories
 
 | Repository | Description | Stack |
-|-----------|-------------|-------|
+|---|---|---|
 | [**Terraform_Module**](https://github.com/gunjanrajput026-ctrl/Terraform_Module) | Reusable Terraform modules for Azure infrastructure | `HCL` `Terraform` |
 | [**Axion-system**](https://github.com/gunjanrajput026-ctrl/Axion-system) | Application platform deployed on Azure with IaC | `Azure` `Terraform` |
 
@@ -57,19 +75,19 @@ My background started in **telecom infrastructure (2019)** and evolved into **cl
 
 # 🏛️ Enterprise Azure Migration & Landing Zone Playbook
 
-> Migrating **100+ applications** across **Dev, UAT and Production** — multiple subscriptions, on-premises datacenter and cloud workloads — with a platform that is **Scalable • Robust • Secure • Reliable • Portable • Governed • Highly Available • Cost Optimised • Backed up • Monitored • Compliant**.
+> Migrating **100+ applications** across Dev, UAT and Production — multiple subscriptions, on-premises datacenter and cloud workloads — with a platform that is **Scalable • Robust • Secure • Reliable • Portable • Governed • Highly Available • Cost Optimised • Backed up • Monitored • Compliant**.
 
 ## 📑 Playbook Index
 
 | # | Section | # | Section |
-|---|---------|---|---------|
+|---|---|---|---|
 | 1 | [Scope & Principles](#1--scope--design-principles) | 10 | [Cloud Migration](#10--cloud-migration) |
 | 2 | [CAF Strategy](#2--cloud-adoption-framework-caf-strategy) | 11 | [FinOps](#11--finops--cost-optimisation) |
 | 3 | [Enterprise Governance & Identity](#3--enterprise-governance--identity) | 12 | [Backup, DR & HA](#12--backup-disaster-recovery--high-availability) |
-| 4 | [Tenant & MG Hierarchy](#4--tenant--management-group-hierarchy) | 13 | [Monitoring & Observability](#13--monitoring--observability) |
+| 4 | [Tenant & MG Hierarchy](#4--tenant--management-group-hierarchy) | 13 | [Monitoring](#13--monitoring--observability) |
 | 5 | [Hub & Spoke Networking](#5--hub--spoke-networking-model) | 14 | [Vendor Management](#14--vendor-management) |
 | 6 | [Security](#6--security-four-layers) | 15 | [Transition & KT](#15--transitions--knowledge-transfer) |
-| 7 | [Terraform Landing Zone](#7--terraform-landing-zone-automation) | 16 | [Team Management & Upskilling](#16--team-management--upskilling-strategy) |
+| 7 | [Terraform Landing Zone](#7--terraform-landing-zone-automation) | 16 | [Team Management](#16--team-management--upskilling-strategy) |
 | 8 | [Terraform Best Practices](#8--terraform-best-practices) | | |
 | 9 | [Azure Repos & Pipelines](#9--azure-repos--devsecops-pipelines) | | |
 
@@ -81,7 +99,7 @@ My background started in **telecom infrastructure (2019)** and evolved into **cl
 <summary><b>Programme scope</b></summary>
 
 | Item | Detail |
-|------|--------|
+|---|---|
 | Applications | 100+ |
 | Environments | Dev, UAT, Production |
 | Hosting | Multiple Azure subscriptions, On-premises datacenter, Cloud workloads |
@@ -95,7 +113,7 @@ My background started in **telecom infrastructure (2019)** and evolved into **cl
 <summary><b>Design principles</b></summary>
 
 | Principle | How it is achieved |
-|-----------|--------------------|
+|---|---|
 | **Scalable** | Subscription-per-workload, modular Terraform, VMSS and autoscale |
 | **Robust** | Zone-redundant design, tested failover, health probes |
 | **Secure** | Zero Trust, Defender for Cloud, private endpoints, centralised inspection |
@@ -122,7 +140,7 @@ flowchart LR
 ```
 
 | CAF Area | What we cover |
-|----------|---------------|
+|---|---|
 | **Plan** | Portfolio discovery, business case, assessment, wave planning |
 | **Ready** | Landing zone, identity, networking, subscriptions, policies |
 | **Adopt** | Migrate (rehost / replatform / refactor), modernise, innovate |
@@ -138,10 +156,10 @@ flowchart LR
 <summary><b>User, Group, RBAC, Defender, Policy</b></summary>
 
 | Area | Practice |
-|------|----------|
+|---|---|
 | **User Management** | Entra ID lifecycle (joiner / mover / leaver), MFA, Conditional Access |
 | **Group Management** | Role-based security groups, dynamic membership where suitable, owners assigned |
-| **RBAC** | Least privilege, **groups only (never individuals)**, scoped at MG / Subscription / RG |
+| **RBAC** | Least privilege, groups only where practical, scoped at MG / Subscription / RG |
 | **Privileged Access** | PIM just-in-time elevation, access reviews, break-glass accounts |
 | **Defender** | Defender for Cloud (CSPM + workload protection) enabled through policy |
 | **Azure Policy** | Initiatives for tagging, allowed regions/SKUs, diagnostics, encryption, backup |
@@ -182,7 +200,7 @@ flowchart TD
 <summary><b>Hierarchy design</b></summary>
 
 | Topic | Design |
-|-------|--------|
+|---|---|
 | **Entra ID Tenant** | Single identity plane for the organisation |
 | **Tenant Root Group** | Holds Platform MG, Sandbox MG, Decommissioned MG and Landing Zones MG |
 | **Subscription boundaries** | Separate subscriptions per environment and per workload for blast-radius, quota and billing isolation |
@@ -190,7 +208,7 @@ flowchart TD
 | **Application subscriptions** | Dev, UAT, Prod landing-zone subscriptions per application group |
 | **Policy & initiatives** | Assigned at MG level and inherited downward |
 | **RBAC group formation** | Naming convention such as `grp-<scope>-<role>` mapped to MG/Sub roles |
-| **Policy exemptions** | Documented justification, owner, approver and **expiry date** |
+| **Policy exemptions** | Documented justification, owner, approver and expiry date |
 
 </details>
 
@@ -198,6 +216,7 @@ flowchart TD
 <summary><b>Subscription onboarding & offboarding</b></summary>
 
 **Onboarding (subscription vending)**
+
 1. Request raised with owner, cost centre, environment and CIDR need.
 2. Subscription created and placed under the correct MG.
 3. Baseline policies, RBAC groups, budgets and diagnostics applied by Terraform.
@@ -205,9 +224,10 @@ flowchart TD
 5. Handover to application team.
 
 **Offboarding**
+
 1. Workload decommission approved.
 2. Data retention and backups verified.
-3. Resources removed, subscription moved to **Decommissioned MG** (deny-all policy).
+3. Resources removed, subscription moved to Decommissioned MG (deny-all policy).
 4. Billing closed and access revoked.
 
 </details>
@@ -216,12 +236,12 @@ flowchart TD
 <summary><b>Best practices — Tenant hierarchy & Entra ID</b></summary>
 
 - Keep hierarchy shallow (3–4 levels), designed around policy and RBAC needs rather than org chart.
-- Assign policy to **Management Groups**, not individual subscriptions.
-- Use dedicated **Sandbox MG** with budget caps and relaxed policy.
+- Assign policy to Management Groups, not individual subscriptions where inheritance is appropriate.
+- Use dedicated Sandbox MG with budget caps and relaxed policy.
 - Enforce MFA and Conditional Access for all users; protect admins with PIM.
-- Maintain two **break-glass** accounts excluded from CA, monitored with alerts.
-- Use **managed identities / service principals with federation** instead of secrets.
-- Regular **access reviews** for privileged groups and guest users.
+- Maintain two break-glass accounts, monitored with alerts.
+- Use managed identities / service principals with federation instead of secrets.
+- Regular access reviews for privileged groups and guest users.
 
 </details>
 
@@ -248,18 +268,18 @@ flowchart LR
 <summary><b>IP address management & CIDR</b></summary>
 
 - One **central IPAM** sheet / tool; every VNet allocated from it, no ad-hoc ranges.
-- **On-premises CIDR assessment first** — collect all on-prem, partner and branch ranges to **avoid overlap** with Azure.
-- Reserve ranges per region, per environment and for growth (hub, spokes, gateway, firewall, bastion subnets).
-- Use right-sized subnets (e.g. `/26` for firewall, `/27` for gateway, `/26` for bastion minimums).
+- **On-premises CIDR assessment first** — collect all on-prem, partner and branch ranges to avoid overlap with Azure.
+- Reserve ranges per region, per environment and for growth.
+- Use right-sized subnets according to Azure service requirements.
 
 | Environment | Example allocation |
-|-------------|--------------------|
+|---|---|
 | Hub | `10.0.0.0/22` |
 | Dev spokes | `10.10.0.0/16` pool |
 | UAT spokes | `10.20.0.0/16` pool |
 | Prod spokes | `10.30.0.0/16` pool |
 
-*(Illustrative values — final plan is based on the on-prem assessment.)*
+*Illustrative values — final plan is based on the on-prem assessment.*
 
 </details>
 
@@ -268,7 +288,7 @@ flowchart LR
 
 - Dedicated subnets: `AzureFirewallSubnet`, `GatewaySubnet`, `AzureBastionSubnet`, shared-services subnet.
 - Firewall Premium where IDPS / TLS inspection is needed.
-- **No workloads in hub** apart from shared services.
+- No workloads in hub apart from shared services.
 - DDoS protection plan on public-facing VNets.
 - Diagnostic logs from firewall, gateway and NSG flow logs to Log Analytics.
 
@@ -277,9 +297,9 @@ flowchart LR
 <details>
 <summary><b>Spoke design, peering, UDR & firewall rules</b></summary>
 
-- One spoke per workload / environment, **peered to hub** (allow forwarded traffic, use remote gateway).
-- **UDR**: `0.0.0.0/0` → Firewall private IP on every spoke subnet; on-prem prefixes → Firewall.
-- **Firewall rules**: deny by default; Network, Application (FQDN) and DNAT rule collections per application, managed as code.
+- One spoke per workload / environment, peered to hub.
+- **UDR:** `0.0.0.0/0` → Firewall private IP on every spoke subnet; on-prem prefixes → Firewall.
+- **Firewall rules:** deny by default; Network, Application (FQDN) and DNAT rule collections per application, managed as code.
 - **NSGs** on every subnet for east-west control.
 
 </details>
@@ -288,10 +308,10 @@ flowchart LR
 <summary><b>Private DNS, Private Endpoints, VPN Gateway & ExpressRoute</b></summary>
 
 | Component | Practice |
-|-----------|----------|
-| **Private DNS Zones** | Centralised in hub (`privatelink.*`), linked to all VNets, resolved via DNS forwarder / Firewall DNS proxy |
-| **Private Endpoints** | All PaaS (Storage, SQL, Key Vault, ACR) private only; public network access disabled |
-| **VPN Gateway** | Active-active, zone-redundant SKU, IPsec/IKEv2 for site-to-site and backup path |
+|---|---|
+| **Private DNS Zones** | Centralised private DNS zones, linked to VNets, resolved via DNS forwarder / Firewall DNS proxy |
+| **Private Endpoints** | PaaS services such as Storage, SQL, Key Vault and ACR accessed privately; public network access disabled where required |
+| **VPN Gateway** | Active-active, zone-redundant SKU where supported, IPsec/IKEv2 for site-to-site and backup path |
 | **ExpressRoute** | Primary private connectivity to on-prem, with VPN as failover, redundant circuits |
 
 </details>
@@ -301,7 +321,7 @@ flowchart LR
 ## 6. 🛡️ Security (Four Layers)
 
 | Layer | Controls |
-|-------|----------|
+|---|---|
 | **Identity Level** | MFA, Conditional Access, PIM, managed identities, access reviews |
 | **Networking Level** | Hub firewall inspection, NSGs, private endpoints, no public IPs by default, DDoS, WAF |
 | **Governance Level** | Azure Policy (deny/audit/modify), resource locks, tagging, exemptions with approval |
@@ -325,8 +345,8 @@ flowchart LR
 ```
 
 | Capability | Tooling / Approach |
-|-----------|--------------------|
-| **Reusable modules** | Versioned modules (tagged releases) for network, policy, MG, subscription, monitoring |
+|---|---|
+| **Reusable modules** | Versioned modules for network, policy, MG, subscription, monitoring |
 | **Linting** | `terraform fmt`, `terraform validate`, `tflint` |
 | **Secret scanning** | Pre-commit + pipeline scanning (e.g. gitleaks) |
 | **Security scanning** | `checkov` / `tfsec` policy checks |
@@ -343,12 +363,12 @@ flowchart LR
 <summary><b>Remote state, access & encryption</b></summary>
 
 | Practice | Detail |
-|----------|--------|
-| **Remote State** | Azure Storage backend, one container per environment, state locking via blob lease |
-| **Least-privilege access** | Only pipeline identity has `Storage Blob Data Contributor`; humans read-only via PIM |
+|---|---|
+| **Remote State** | Azure Storage backend, separate state keys or containers per environment, state locking via blob lease |
+| **Least-privilege access** | Only pipeline identity has required Blob Data permissions; humans read-only via PIM |
 | **Encryption at rest** | Storage encryption with platform or customer-managed keys, blob versioning and soft delete |
-| **Network protection** | State storage on private endpoint, public access disabled |
-| **No secrets in state** | Use Key Vault references and managed identities |
+| **Network protection** | State storage on private endpoint where architecture supports it |
+| **Sensitive data** | Mark sensitive Terraform variables, avoid exposing secrets in outputs and state |
 
 ```hcl
 terraform {
@@ -371,6 +391,7 @@ terraform {
 - One state per blast-radius (connectivity, identity, policy, app stacks).
 - Consistent naming and mandatory tags (owner, cost centre, environment).
 - No manual portal changes; drift is detected and corrected through pipelines.
+- Keep production secrets out of Git repositories.
 
 </details>
 
@@ -382,13 +403,13 @@ terraform {
 <summary><b>Branching strategy & policies</b></summary>
 
 | Item | Standard |
-|------|----------|
-| **Strategy** | **Trunk-based development** |
+|---|---|
+| **Strategy** | Trunk-based development |
 | **Feature branches** | Short-lived, merged within days |
-| **Pull Requests** | **Mandatory** for every change |
-| **Reviewers** | Minimum / maximum reviewers enforced, author cannot self-approve |
+| **Pull Requests** | Mandatory for every change |
+| **Reviewers** | Minimum reviewers enforced, author cannot self-approve |
 | **Build validation** | Validate & Test pipeline must pass |
-| **Main branch** | Protected, **no delete**, no direct push, no force push |
+| **Main branch** | Protected, no delete, no direct push, no force push |
 | **Code owners** | `CODEOWNERS` for network, security, policy and platform modules |
 | **Comment resolution** | All comments resolved before merge |
 
@@ -398,7 +419,7 @@ terraform {
 <summary><b>Pipeline templates</b></summary>
 
 | Template | Purpose |
-|----------|---------|
+|---|---|
 | **Validate & Test** | fmt, validate, lint, secret and security scans, unit tests |
 | **Build** | Package and publish module / artifact versions |
 | **Deployment** | Plan with environment-specific variables |
@@ -412,16 +433,18 @@ stages:
   - stage: Validate
     jobs:
       - template: templates/validate-test.yml
+
   - stage: Plan
     dependsOn: Validate
     jobs:
       - template: templates/plan.yml
+
   - stage: Apply
     dependsOn: Plan
     condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
     jobs:
       - deployment: apply
-        environment: prod-approval   # manual approval gate
+        environment: prod-approval
         strategy:
           runOnce:
             deploy:
@@ -434,9 +457,9 @@ stages:
 <details>
 <summary><b>Middleware setup with custom data script</b></summary>
 
-- VM bootstrap through **`custom_data` / cloud-init** for installing and configuring middleware (e.g. Nginx, runtime packages, agents).
+- VM bootstrap through `custom_data` / cloud-init for installing and configuring middleware (e.g. Nginx, runtime packages, agents).
 - Scripts stored in repo, versioned and reviewed through PR.
-- Secrets fetched at runtime from **Key Vault** using managed identity, never embedded in scripts.
+- Secrets fetched at runtime from Key Vault using managed identity, never embedded in scripts.
 
 </details>
 
@@ -453,11 +476,11 @@ flowchart LR
 <summary><b>Strategies, discovery, assessment & readiness</b></summary>
 
 | Stage | Activities |
-|-------|-----------|
+|---|---|
 | **Discovery** | Inventory servers, apps, dependencies, owners, data volumes (Azure Migrate) |
 | **Assessment** | Sizing, cost, compatibility, risk and complexity scoring |
 | **Readiness** | Landing zone ready, connectivity validated, access, backup and monitoring baselines |
-| **Strategy** | **Rehost, Replatform, Refactor, Rearchitect, Retire, Retain** |
+| **Strategy** | Rehost, Replatform, Refactor, Rearchitect, Retire, Retain |
 | **Waves** | Group by dependency and risk; Dev → UAT → Prod |
 
 </details>
@@ -466,14 +489,16 @@ flowchart LR
 <summary><b>Pre / During / Post checklists</b></summary>
 
 **✅ Pre-migration**
+
 - [ ] Application owner, dependencies and data flows documented
-- [ ] CIDR and DNS plan validated (no overlap with on-prem)
+- [ ] CIDR and DNS plan validated
 - [ ] Landing zone, firewall rules and private endpoints ready
 - [ ] Backups taken and restore tested
 - [ ] Rollback plan and success criteria approved
 - [ ] Change window and stakeholder sign-off obtained
 
 **🔄 During migration**
+
 - [ ] Replication health and lag monitored
 - [ ] Change freeze enforced
 - [ ] Cutover runbook followed step by step
@@ -481,6 +506,7 @@ flowchart LR
 - [ ] Go / No-Go decision recorded
 
 **🏁 Post-migration**
+
 - [ ] Functional, performance and security validation completed
 - [ ] DNS / connectivity switched and verified
 - [ ] Monitoring, alerts and backup enabled
@@ -503,7 +529,7 @@ flowchart LR
 ## 11. 💰 FinOps & Cost Optimisation
 
 | Area | Action |
-|------|--------|
+|---|---|
 | **Idle resources** | Weekly review through Advisor / Resource Graph, owner confirmation, cleanup |
 | **Unattached disks** | Detect with scheduled query, snapshot if needed, delete |
 | **Oversized compute** | Right-size using CPU / memory metrics |
@@ -518,24 +544,24 @@ flowchart LR
 ## 12. 💾 Backup, Disaster Recovery & High Availability
 
 | Topic | Approach |
-|-------|----------|
+|---|---|
 | **LRS** | Dev / non-critical data |
 | **ZRS** | Zone-level resilience for production |
 | **GRS / GZRS** | Cross-region protection for DR |
 | **VMSS** | Scale and spread across zones for stateless tiers |
-| **Regions** | **Primary region + secondary (paired) region** |
-| **RTO / RPO** | Defined per application tier (Tier 0–3) and tested |
+| **Regions** | Primary region + secondary region |
+| **RTO / RPO** | Defined per application tier and tested |
 | **Backup** | Azure Backup enforced by policy, tested restores |
 | **DR** | Azure Site Recovery with documented, rehearsed failover and failback |
 
 | Tier | Example RTO | Example RPO |
-|------|-------------|-------------|
+|---|---|---|
 | Tier 0 – Critical | < 1 hour | Near zero |
 | Tier 1 – High | 4 hours | 15 min |
 | Tier 2 – Medium | 24 hours | 4 hours |
 | Tier 3 – Low | 72 hours | 24 hours |
 
-*(Illustrative — actual targets agreed with business owners.)*
+*Illustrative — actual targets agreed with business owners.*
 
 ---
 
@@ -543,7 +569,7 @@ flowchart LR
 
 - **Azure Monitor** with central **Log Analytics** workspace strategy.
 - Diagnostic settings enforced by **Azure Policy** on all resources.
-- Metric, log and activity-log **alerts** with action groups and escalation.
+- Metric, log and activity-log alerts with action groups and escalation.
 - **Workbooks / dashboards** for platform health, cost and security posture.
 - **Application Insights** for APM, with SLO-based alerting.
 - Alerts mapped to runbooks and on-call rotation.
@@ -556,7 +582,7 @@ flowchart LR
 <summary><b>Technical task assignment & SOW</b></summary>
 
 | Element | Definition |
-|---------|-----------|
+|---|---|
 | **Scope** | What is in and out |
 | **Deliverables** | Documents, code, environments to be handed over |
 | **Acceptance criteria** | Measurable conditions for sign-off |
@@ -584,7 +610,7 @@ flowchart LR
 
 - **Escalation matrix** (L1 → L2 → Delivery Head → Executive sponsor) with response times.
 - **Least-privilege** vendor access: dedicated groups, PIM time-bound roles, no shared accounts, activity logged.
-- **Weekly review** and **retro calls** to track progress and improvement.
+- **Weekly review** and retro calls to track progress and improvement.
 - **Deliverable sign-off** against acceptance criteria.
 - **Payment milestones** released only after sign-off, as per contract.
 
@@ -600,7 +626,7 @@ flowchart LR
 - Handover accepted through a formal checklist and sign-off.
 
 | Activity | Platform Team | App Team | Vendor | Security |
-|----------|:-:|:-:|:-:|:-:|
+|---|:---:|:---:|:---:|:---:|
 | Landing zone changes | A/R | I | C | C |
 | App deployment | C | A/R | C | I |
 | Policy exemptions | R | C | I | A |
@@ -613,7 +639,7 @@ flowchart LR
 - **Skill matrix** to find gaps across Azure, Terraform, security and DevOps.
 - **Certification roadmap:** AZ-104, AZ-305, AZ-500, AZ-400, Terraform Associate.
 - **Internal KT sessions and workshops**, brown-bag talks and hands-on labs.
-- **New initiatives:** structured **senior-level interviews**, defined role expectations, onboarding KT.
+- **New initiatives:** structured senior-level interviews, defined role expectations, onboarding KT.
 - Pairing and code reviews for continuous learning; regular 1:1s and goal tracking.
 
 ---
@@ -621,7 +647,7 @@ flowchart LR
 ## 💼 Experience
 
 | Role | Organisation | Period |
-|------|--------------|--------|
+|---|---|---|
 | **DevSecOps Engineer** | Globis Consultancy Services Pvt. Ltd. | Aug 2025 – Present |
 | **Support Function Engineer** | Aerial Telecom Solutions | Dec 2023 – Jul 2025 |
 | **NTP Engineer** | Nisom Tele Infra | Jan 2019 – Nov 2023 |
@@ -634,8 +660,12 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gunjanrajput026-ctrl&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunjanrajput026-ctrl&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gunjanrajput026-ctrl&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunjanrajput026-ctrl&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gunjanrajput026-ctrl&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -650,8 +680,8 @@ flowchart LR
 
 <br/>
 
-*"Automate everything, govern by policy, secure by default."*
+*"Automate everything. Govern by policy. Secure by default."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
